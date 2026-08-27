@@ -1,0 +1,26 @@
+# CLion / JetBrains
+.idea/
+
+# CMake build directories
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+
+# perf profiling output
+perf.data
+perf.data.old
+
+# Misc
+.DS_Store
