@@ -813,23 +813,13 @@ sudo perf report
 
 # Future Improvements
 
-Potential extensions include:
+## Future Extensions
 
-- custom arena / pool allocator for orders
-- reducing dynamic allocations
-- replacing node-based price-level structures
-- improving cache locality
-- more compact order-location metadata
-- alternative price-index structures
-- hardware performance-counter analysis
-- branch/cache-miss benchmarking
-- allocation-count benchmarking
-- historical exchange order-flow replay
-- binary market-data ingestion
-- additional benchmark workloads
+Potential extensions to the current implementation include:
 
-These are intentionally left as future work rather than introducing complexity
-without measurement.
+- **Custom memory allocator / object pool** to reduce dynamic allocation overhead and improve latency predictability.
+- **Multi-symbol order book support** to manage independent books for multiple instruments within a single matching engine.
+- **Market-data replay integration** to benchmark the matching engine against realistic exchange-style order flow.
 
 ---
 
